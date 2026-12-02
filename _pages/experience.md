@@ -17,6 +17,6 @@ h1 {
   💼 Doctoral Researcher
 </div>
 
-02 / 2023 - Present: Doctoral Researcher at [Siemens Research](https://www.siemens.com/global/en.html), Munich, Germany 🇩🇪  
-Advised by [Prof. Volker Tresp](https://www.dbs.ifi.lmu.de/~tresp/), [Dr. Steffen Lamparter](https://www.siemens.com/global/en.html), and [Dr. Yushan Liu](https://www.siemens.com/global/en.html)  
-Valuable Mentorship from [Dr. Jindong Gu](https://www.siemens.com/global/en.html), [Dr. Zhen Han](https://www.siemens.com/global/en.html) and [Dr. Yunpu Ma](https://www.siemens.com/global/en.html)
+04 / 2023 - Present: Doctoral Researcher at [Siemens Research](https://www.siemens.com/global/en.html), Munich, Germany 🇩🇪  
+Advised by [Prof. Volker Tresp](https://www.dbs.ifi.lmu.de/~tresp/), [Dr. Steffen Lamparter](https://www.linkedin.com/in/steffen-lamparter-b11aa8146/?originalSubdomain=de), and [Dr. Yushan Liu](https://scholar.google.com/citations?user=OU8wf5kAAAAJ&hl=de)  
+Valuable Mentorship from [Dr. Jindong Gu](https://jindonggu.github.io/), [Dr. Zhen Han](https://sites.google.com/view/zhenhan/home) and [Dr. Yunpu Ma](https://yunpuma.github.io/)

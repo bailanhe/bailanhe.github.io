@@ -16,7 +16,7 @@ h1 {
   🎓 PhD Student in Computer Science
 </div>
 
-03 / 2023 - Present: Computer Science, University of Munich (LMU Munich), Munich Germany 🇩🇪  
+04 / 2023 - Present: Computer Science, University of Munich (LMU Munich), Munich Germany 🇩🇪  
 Industry PhD at Siemens AG  
 Affiliated with [TRESP Lab](https://tresp-lab.github.io/), [MCML](https://mcml.ai/) and [relAI](https://zuseschoolrelai.de/)  
 Advised by [Prof. Dr. Volker Tresp](https://www.dbs.ifi.lmu.de/~tresp/)  

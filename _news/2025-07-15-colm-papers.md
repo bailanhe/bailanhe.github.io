@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-* **07 / 2025** 🎉 **One papers got accepted at COLM 2025!** The topic is on Fact Asymmetry. Congrats to all co-authors!
+* **07 / 2025** 🎉 **One paper got accepted at COLM 2025!** It studies fact asymmetry in LLMs. Congrats to all co-authors!
