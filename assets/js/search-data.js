@@ -64,11 +64,11 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
-            },},{id: "news-07-2025-one-papers-got-accepted-at-colm-2025-the-topic-is-on-fact-asymmetry-congrats-to-all-co-authors",
-          title: '07 / 2025 🎉 One papers got accepted at COLM 2025! The topic...',
+            },},{id: "news-07-2025-one-paper-got-accepted-at-colm-2025-it-studies-fact-asymmetry-in-llms-congrats-to-all-co-authors",
+          title: '07 / 2025 🎉 One paper got accepted at COLM 2025! It studies...',
           description: "",
-          section: "News",},{id: "news-09-2025-we-are-the-winners-of-the-red-teaming-challenge-hosted-by-and-top-0-3-among-a-total-of-5911-international-participants-stay-tuned-for-our-detailed-reports",
-          title: '09 / 2025 🏆 We are the winners of the Red‑Teaming Challenge hosted...',
+          section: "News",},{id: "news-09-2025-we-received-an-honorable-mention-in-the-red-teaming-challenge-hosted-by-and-one-of-20-awarded-teams-among-5-911-participants",
+          title: '09 / 2025 🏆 We received an Honorable Mention in the Red‑Teaming Challenge...',
           description: "",
           section: "News",},{
         id: 'social-email',
